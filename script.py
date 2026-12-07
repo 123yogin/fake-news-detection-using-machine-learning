@@ -1,8 +1,9 @@
+import os
 import requests
 import pandas as pd
 import datetime
 
-API_KEY = '552e6ba0f1f549a9bdcb0912a0023e05'
+API_KEY = os.environ.get('NEWSAPI_KEY', '')  # get a free key at newsapi.org
 BASE_URL = 'https://newsapi.org/v2/everything'
 QUERY = 'fake news'
 
